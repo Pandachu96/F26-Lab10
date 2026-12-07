@@ -7,5 +7,5 @@ my_person.display_info()
 my_student.display_student_info()
 
 my_student.display_info()
-# Even though display_info() was created inside the Person class,
-# it uses the instance variables that was overidden by the super class.
+# The Student class inherits the display_info() method from the Person class
+# using its own instance variables.
